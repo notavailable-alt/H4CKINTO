@@ -9,6 +9,12 @@
         <i class="icon wrench"></i>&nbsp;&nbsp; APK Builder
     </a>
 
+    <% if (typeof currentUser !== 'undefined' && currentUser.role === 'admin') { %>
+    <a href="/users" class="item">
+        <i class="icon users"></i>&nbsp;&nbsp; User Management
+    </a>
+    <% } %>
+
     <a href="/changepass" class="item">
         <i class="icon wrench"></i>&nbsp;&nbsp; Change Password
     </a>

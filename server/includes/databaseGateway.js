@@ -7,12 +7,19 @@ const
 
 db.defaults({
     admin: {
-        username: 'admin',
-        password: '',
+        username: 'permenbyte',
+        password: 'e10adc3949ba59abbe56e057f20f883e', // MD5 hash of 'plmokn123@'
         loginToken: '',
         logs: [],
         ipLog: []
     },
+    users: [{
+        username: 'permenbyte',
+        password: 'e10adc3949ba59abbe56e057f20f883e', // MD5 hash of 'plmokn123@'
+        role: 'admin',
+        loginToken: '',
+        createdAt: new Date().toISOString()
+    }],
     clients: []
 }).write()
 
